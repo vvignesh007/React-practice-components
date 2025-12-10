@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <title>Login Form</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f8f9fa;
+    }
+    .card {
+      width: 350px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">NavBar</a>
+    </div>
+  </nav>
+
+  <!-- Login Card -->
+  <div class="card p-4">
+    <h4 class="text-center mb-3">Login</h4>
+    <form id="formid">
+      <div class="mb-3">
+        <input type="text" placeholder="Enter username" id="usn-box" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <input type="password" placeholder="Enter password" id="pw-box" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Submit</button>
+    </form>
+  </div>
+
+  <script src="../../bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    let usn = document.getElementById('usn-box');
+    let pwd = document.getElementById('pw-box');
+    let form = document.getElementById('formid');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      let username = usn.value.trim();
+      let password = pwd.value.trim();
+
+      let user = {
+        uname: username,
+        pswd: password
+      };
+
+      console.log(user);
+
+      usn.value = "";
+      pwd.value = "";
+    });
+  </script>
+
+</body>
+</html>

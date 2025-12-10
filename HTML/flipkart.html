@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>Flipkart</title>
+    <style>
+        * {
+            margin: 0;
+        }
+        body {
+            background-color: rgb(217, 214, 211);
+        }
+        nav>.items>span>span {
+            color: rgb(216, 153, 51);
+        }
+        nav>.items>h2 {
+            color: blue;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+                         'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        nav {
+            display: flex;
+            flex-direction: row;
+            padding: 5px;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: white;
+        }
+        nav>.items>div {
+            padding: 5px;
+            background-color: rgb(177, 175, 175);
+            width: 300px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+        nav>.items>div>input {
+            border: none;
+            background-color: rgb(177, 175, 175);
+            width: 250px;
+            outline: none;
+        }
+        /* Remove old hover for login button and apply to the whole #login div */
+        #login {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 10px;
+            background-color: rgb(177, 175, 175);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            width: 80px;
+        }
+        #login>button {
+            border: none;
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+        }
+        #login:hover {
+            background-color: rgb(74, 74, 229);
+            color: white;
+            width: 80px;
+        }
+        nav>.items>a {
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap; 
+           justify-content: space-evenly;
+           gap: 15px;
+           padding: 15px;
+            background-color: white;
+            margin-top: 5px;
+            max-width: 100%;
+            justify-content: flex-start; 
+            align-content: flex-start;
+    }
+
+        .container>.items
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            width: 150px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px red;
+            position: relative;
+        }
+        .container>.items>img
+        {
+                margin-top: 0px;
+                padding-top: 0px;
+                height: 168px;
+                width: 130px;
+                object-fit: cover;
+            display: block;
+            position: relative;
+            background-size: cover;
+        }
+        .container>.items>h5{
+            position: absolute;
+            bottom: 3px;   /* Align text at bottom */
+            text-align: center;
+            width: 100%;
+            margin-top: 90px;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="items"><h2>Flipkart</h2><span>Explore<span> plus</span></span></div>
+        <div class="items">
+            <div>
+                <i class="bi bi-search"></i>
+                <input type="search" placeholder="search products,brands and more">
+            </div>
+        </div>
+        <div class="items">
+            <div id="login">
+                <i class="bi bi-person-fill"></i>
+                <button>Login</button>
+                <i class="bi bi-chevron-down"></i>
+            </div>
+        </div>
+        <div class="items"><i class="bi bi-cart2"></i><a href="">Cart</a></div>
+        <div class="items"><i class="bi bi-shop-window"></i><a href="">Become a seller</a></div>
+        <div class="items"><i class="bi bi-three-dots-vertical"></i></div>
+    </nav>
+    <div class="container">
+        <div class="items">
+            <img src="flag.png" alt="">
+            <h5>lorem</h5>
+        </div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        
+
+    </div>
+</body>
+</html>
